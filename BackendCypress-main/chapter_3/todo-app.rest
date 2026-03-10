@@ -1,0 +1,17 @@
+//POST http://localhost:8383/api/login
+//Content-Type: application/json
+
+//{
+  //"email": "andreea@gmail.com",
+  //"parola": "licenta"
+//}
+
+//DELETE http://localhost:8383/api/retete/14
+
+
+
+GET http://localhost:8383/api/retete
+
+
+
+
